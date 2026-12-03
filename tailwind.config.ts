@@ -33,13 +33,14 @@ export default {
         sans: ["var(--font-sans)", "sans-serif"],
       },
       keyframes: {
+        // Transform-only: never start at opacity 0 so LCP (hero headline) stays measurable.
         "rise-in": {
-          "0%": { opacity: "0", transform: "translateY(18px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
+          "0%": { transform: "translateY(14px)" },
+          "100%": { transform: "translateY(0)" },
         },
         "fade-in": {
-          "0%": { opacity: "0" },
-          "100%": { opacity: "1" },
+          "0%": { transform: "translateY(8px)" },
+          "100%": { transform: "translateY(0)" },
         },
         float: {
           "0%, 100%": { transform: "translateY(0px)" },
@@ -51,8 +52,8 @@ export default {
         },
       },
       animation: {
-        "rise-in": "rise-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both",
-        "fade-in": "fade-in 0.9s ease both",
+        "rise-in": "rise-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both",
+        "fade-in": "fade-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both",
         float: "float 5.5s ease-in-out infinite",
         "lang-drift": "lang-drift 6s ease-in-out infinite",
       },

@@ -24,17 +24,18 @@ export default function Home() {
 
         <div className="relative mx-auto grid min-h-[100svh] w-full max-w-6xl items-center gap-10 px-5 pb-16 pt-8 sm:px-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12 lg:pb-20 lg:pt-10">
           <div className="max-w-xl">
-            <p className="animate-rise-in font-display text-3xl font-bold tracking-tight text-leaf-deep sm:text-4xl">
+            {/* Brand + H1 paint immediately (no opacity-0 entrance) so LCP can measure. */}
+            <p className="font-display text-3xl font-bold tracking-tight text-leaf-deep sm:text-4xl">
               Versalo
             </p>
-            <h1 className="animate-rise-in delay-1 mt-5 font-display text-[2.15rem] font-extrabold leading-[1.08] tracking-tight text-ink text-balance sm:text-5xl lg:text-[3.35rem]">
+            <h1 className="mt-5 font-display text-[2.15rem] font-extrabold leading-[1.08] tracking-tight text-ink text-balance sm:text-5xl lg:text-[3.35rem]">
               Sell in 30 languages by Friday
             </h1>
-            <p className="animate-rise-in delay-2 mt-5 max-w-md text-base leading-relaxed text-ink-soft sm:text-lg">
+            <p className="animate-rise-in mt-5 max-w-md text-base leading-relaxed text-ink-soft sm:text-lg">
               Translate your Shopify store into thirty languages in one click —
               so international buyers check out without leaving your brand.
             </p>
-            <div className="animate-rise-in delay-3 mt-8 flex flex-wrap items-center gap-3">
+            <div className="animate-rise-in delay-1 mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#pricing"
                 className="inline-flex items-center justify-center rounded-lg bg-leaf px-5 py-3 text-sm font-semibold text-white transition hover:bg-leaf-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-leaf"
@@ -50,7 +51,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="animate-fade-in delay-4 w-full min-w-0">
+          <div className="animate-fade-in delay-2 w-full min-w-0">
             <HeroVisual />
             <span className="sr-only">
               Product illustration of a Shopify store being translated into
